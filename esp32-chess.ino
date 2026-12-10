@@ -45,6 +45,15 @@ void setup() {
   server.on("/script.js", []() {
     handleFile("/script.js", "application/javascript");
   });
+  server.on("/logo.PNG", []() {
+    handleFile("/logo.PNG", "image/png");
+  });
+  server.on("/player1.html", []() {
+    handleFile("/player1.html", "text/html");
+  });
+  server.on("/player2.html", []() {
+    handleFile("/player2.html", "text/html");
+  });
 
   server.begin();
 }
