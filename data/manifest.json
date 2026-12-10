@@ -1,0 +1,19 @@
+{
+    "id": "esp32-chess",
+    "name": "ESP32 Chess",
+    "version": "0.1.0",
+    "description": "A chess game for ESP32",
+    "author": "Clement",
+    "license": "MIT",
+    "icons": [
+        {
+            "src": "logo.PNG",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "start_url": "/index.html",
+    "display": "standalone",
+    "background_color": "#041bcc",
+    "theme_color": "#041bcc"
+}

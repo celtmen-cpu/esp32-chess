@@ -51,8 +51,11 @@ void setup() {
   server.on("/player1.html", []() {
     handleFile("/player1.html", "text/html");
   });
-  server.on("/player2.html", []() {
-    handleFile("/player2.html", "text/html");
+  server.on("/game/player2.html", []() {
+    handleFile("/game/player2.html", "text/html");
+  });
+  server.on("/manifest.json", []() {
+    handleFile("/manifest.json", "application/manifest+json");
   });
 
   server.begin();
