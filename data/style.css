@@ -8,3 +8,18 @@ h1{
   color: #ffffff;
   text-align: center;
 }
+p{
+    color: #ffffff;
+    text-align: center;
+}
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #ffffff;
+  color: #041bcc;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
