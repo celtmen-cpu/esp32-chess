@@ -8,5 +8,14 @@
   <body>
     <h1>You are Player 1</h1>
     <p>So you play as white pieces.</p>
+    <input id="input" type="text" id="test" placeholder="test" value="test">
+    <button onclick="afficher()">Send</button>
+    <link rel="script" href="../script.js">
+    <script>
+        function afficher() {
+            var input = document.getElementById("input").value;
+            window.alert(input);
+        }
+    </script>
   </body>
 </html>
