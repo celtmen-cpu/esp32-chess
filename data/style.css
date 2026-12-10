@@ -1,5 +1,6 @@
 body {
   font-family: Arial, sans-serif;
+  font-size: 1.5em;
   background-color: #041bcc;
   margin: 0;
   padding: 0;
@@ -22,4 +23,8 @@ button {
   border: none;
   border-radius: 5px;
   cursor: pointer;
+}
+img{
+    margin: auto;
+    display: block;
 }
